@@ -104,7 +104,8 @@
    "flexible": 0.8938589840788476
   },
   "ifeval": {
-   "error": "HTTPConnectionPool(host='127.0.0.1', port=8161): Read timed out. (read timeout=300)"
+   "score": 0.4066543438077634,
+   "inst_strict": 0.5167865707434053
   }
  }
 }
