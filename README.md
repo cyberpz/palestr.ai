@@ -10,6 +10,7 @@ Scores in %, `tok/s` from a 600-token throughput probe. `⏳` = run pending.
 
 | Model | Quant | tok/s | MMLU-g | GSM8K | IFEval | Code* |
 |---|---|---:|---:|---:|---:|---:|
+| Bonsai 2.5 27B | Q2_0 | 32.6 | 51.6 | 0.0 | ⏳ | — |
 | flint 40B-A2.5B | Q3_K_XL | 63.7 | 66.8 | 60.7 | 26.8 | 76.0 |
 | gemma4-12b-tense-edit (Gemma4-12B) | Q4 | 27.6 | 11.7 | 11.0 | 14.4 | 23.8 |
 | Granite 4.2 30B | Q4_K_M | 17.5 | 69.0 | 89.3 | 40.7 | 75.8 |
